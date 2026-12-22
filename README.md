@@ -1,13 +1,11 @@
+
 <div align="center">
 
-<!-- BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Nitika%20Pral&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Frontend%20Developer%20%7C%20React%20Specialist%20%7C%20UI%20Craftsperson&descAlignY=52&descSize=16" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Nitika%20Pral&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Frontend%20Developer%20%7C%20React%20Specialist&descAlignY=52&descSize=16" />
 
-### *Turning ideas into pixel-perfect, high-performance web experiences*
+### Turning ideas into thoughtful, responsive web experiences
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=React+%7C+Tailwind+CSS+%7C+GSAP+%7C+Three.js;Building+responsive+%26+accessible+UIs;Always+learning%2C+always+growing)](https://git.io/typing-svg)
-
-<br/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=React+%7C+JavaScript+%7C+TypeScript;Responsive+and+accessible+interfaces;Building+scalable+frontend+experiences)](https://git.io/typing-svg)
 
 [![GitHub followers](https://img.shields.io/github/followers/Nitikapral?label=Follow&style=social)](https://github.com/Nitikapral)
 [![Profile Views](https://komarev.com/ghpvc/?username=Nitikapral&label=Profile%20Views&color=58A6FF&style=flat)](https://github.com/Nitikapral)
@@ -18,184 +16,131 @@
 
 ## About Me
 
+I'm **Nitika Pral**, a Frontend Developer with 3+ years of experience building responsive, maintainable, and user-focused web applications. I work primarily with **React.js, JavaScript, and modern frontend technologies**, turning product requirements and designs into reliable interfaces.
+
+My experience includes government, energy, real estate, and education platforms. I enjoy creating reusable components, integrating APIs, improving usability, and paying attention to accessibility and performance.
+
 ```javascript
 const nitika = {
-  role:        "Frontend Developer @ Kreate Technologies Pvt. Ltd.",
-  since:       "October 2023",
-  location:    "India",
-  passions:    ["Clean UI", "Smooth Animations", "Accessible Web"],
-  currentFocus: "Building scalable React apps with delightful UX",
-  goal:        "Crafting interfaces that users love to interact with",
-  funFact:     "I debug CSS at midnight and call it meditation"
+  role: "Frontend Developer",
+  experience: "3+ years",
+  location: "India",
+  focus: [
+    "React application development",
+    "Responsive UI engineering",
+    "Reusable component architecture",
+    "Accessibility and user experience"
+  ],
+  currentlyExploring: ["GSAP", "Three.js", "Frontend performance"]
 };
 ```
-
-I'm a **Frontend Developer** with hands-on experience in building responsive, performant, and visually engaging web applications. From government platforms to energy sector dashboards, I've **crafted and delivered** production-ready products that balance aesthetics with functionality. I care deeply about **developer experience**, **accessibility (WCAG)**, and **writing clean, maintainable code**.
 
 ---
 
 ## Tech Stack
 
-### Frontend
+### Frontend Development
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 ### Animation & 3D
+
 ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)
 
 ### Tools & Workflow
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
 
 ---
 
-## React — My Core Expertise
+## React Development
 
-React is where I spend most of my engineering energy. Here's a deeper look at what I bring to every React project:
+- **Component architecture:** Building reusable, composable components with clear responsibilities.
+- **Hooks and state:** Working with `useState`, `useEffect`, `useReducer`, `useContext`, and custom hooks.
+- **API integration:** Connecting REST APIs and managing loading, success, and error states.
+- **Responsive styling:** Creating consistent interfaces with Tailwind CSS, SCSS, and Bootstrap.
+- **Performance:** Applying lazy loading, code splitting, and memoization where appropriate.
+- **Motion and interaction:** Exploring GSAP-powered animations and Three.js experiences.
+- **Accessibility:** Using semantic HTML, keyboard-friendly interactions, and accessible UI patterns.
 
-### Architecture & Patterns
-- **Component Design** — Building atomic, reusable, and composable components with clear separation of concerns
-- **Custom Hooks** — Abstracting complex logic into clean, testable hooks (`useDebounce`, `useFetch`, `useIntersectionObserver`, etc.)
-- **State Management** — Experienced with `useState`, `useReducer`, `useContext`, and integrating external stores
-- **Code Splitting** — Leveraging `React.lazy` + `Suspense` for route-level and component-level splitting
-- **Performance Optimization** — Profiling with React DevTools, applying `useMemo`, `useCallback`, and `memo` where they genuinely help
+### Typical Project Structure
 
-### Data & APIs
-- Consuming **REST APIs** with Axios — handling loading, error, and success states cleanly
-- Building **custom data-fetching hooks** to keep components lean and logic reusable
-- Managing **async UI states** with skeleton loaders, optimistic updates, and graceful error boundaries
-
-### Styling in React
-- **Tailwind CSS** — utility-first, responsive, and theme-consistent UI at speed
-- **SCSS Modules** — scoped styles, variables, and mixins for complex component-level styling
-- **Dynamic class management** with `clsx` / `classnames` for conditional styling patterns
-
-### Animation in React
-- **GSAP + React** — integrating timeline animations with `useRef` and `useEffect` for scroll-triggered reveals, hero sequences, and page transitions
-- **Three.js in React** — embedding 3D scenes using ref-managed canvases for immersive landing experiences
-
-### Project Structure I Follow
-```
+```text
 src/
-├── components/       # Reusable UI atoms & molecules
-├── pages/            # Route-level page components
-├── hooks/            # Custom React hooks
-├── context/          # Global state via Context API
-├── services/         # API calls & data layer
-├── utils/            # Pure helper functions
-└── assets/           # Images, fonts, icons
+├── components/
+├── pages/
+├── hooks/
+├── context/
+├── services/
+├── utils/
+└── assets/
 ```
-
-### Best Practices I Live By
-- Write **self-documenting component names** — no guessing what `Card.jsx` does
-- Keep components **small and focused** — if it scrolls, it should be split
-- Always handle **loading + error + empty states** — not just the happy path
-- Prefer **composition over prop drilling** — use children, render props, or context wisely
-- Accessibility first — **semantic HTML**, `aria-*` attributes, and keyboard navigation
 
 ---
 
 ## Featured Projects
 
----
-
 ### National Dam Safety Authority (NDSA)
 
-> A robust government web platform delivering dam safety guidelines, compliance information, and public awareness resources across India.
+A public-sector web platform focused on dam safety guidelines, compliance information, and public awareness.
 
-| | |
-|---|---|
-| **Tech Stack** | React · Tailwind CSS · REST APIs |
-| **Type** | Government / Public Sector |
+**Tech:** React · Tailwind CSS · REST APIs
 
-**Key Highlights**
-
-- Built a scalable, information-dense UI following government accessibility standards
-- Fully responsive layout with mobile-first approach for wider reach
-- WCAG 2.1 compliant — accessible to all users including differently-abled citizens
-- Optimized bundle size and lazy-loaded routes for fast page loads on low-bandwidth networks
-- Integrated dynamic search for navigating guidelines and circulars
-
----
+- Developed responsive interfaces for information-heavy content.
+- Worked on accessible layouts and intuitive content navigation.
+- Integrated dynamic data and API-driven UI elements.
 
 ### Mital Green Energy
 
-> A clean, modern React-based web platform for a green energy company — focused on visual storytelling, brand identity, and seamless UX.
+A corporate web experience for a green energy brand, with an emphasis on visual storytelling and user experience.
 
-| | |
-|---|---|
-| **Tech Stack** | React · SCSS · GSAP |
-| **Type** | Corporate / Clean Energy |
+**Tech:** React · SCSS · GSAP
 
-**Key Highlights**
-
-- Designed a visually immersive UI communicating the brand's sustainability mission
-- Integrated GSAP animations for smooth scroll-triggered section reveals
-- Built a fully responsive grid layout adaptable from mobile to 4K displays
-- Conversion-focused landing page structure with clear CTAs
-- Implemented dynamic theming to support brand-aligned color modes
-
----
+- Built responsive sections and branded UI components.
+- Used motion to support the visual flow of the experience.
+- Focused on clear content hierarchy and calls to action.
 
 ### Kreate SPC
 
-> Responsive web application with seamless API integration for a real estate and smart property platform.
+A real-estate and smart-property web application with API-connected frontend experiences.
 
-| | |
-|---|---|
-| **Tech Stack** | React · Tailwind CSS · REST APIs |
-| **Type** | PropTech |
+**Tech:** React · Tailwind CSS · REST APIs
 
-**Key Highlights**
-
-- Integrated RESTful APIs with React frontend using Axios
-- Built dynamic dashboards with real-time data rendering
-- Delivered pixel-perfect responsive layouts across all breakpoints
-- Improved load performance by 40% via API response caching and lazy loading
-
----
+- Integrated REST APIs into frontend workflows.
+- Built responsive, data-driven interface components.
+- Focused on consistent layouts across screen sizes.
 
 ### Kreate Energy
 
-> Interactive and scalable web components for an energy sector platform, engineered for high engagement and personalized user experiences.
+An energy-sector platform with reusable interface components and data-focused user experiences.
 
-| | |
-|---|---|
-| **Tech Stack** | React · SCSS |
-| **Type** | Energy / Data-Driven |
+**Tech:** React · SCSS
 
-**Key Highlights**
-
-- Increased user engagement by **25%** through redesigned UI/UX flows
-- Implemented dynamic theming system supporting brand and white-label modes
-- Built reusable component library reducing development time for new features
-- Real-time data visualization components with animated chart transitions
-
----
+- Developed reusable frontend components.
+- Worked on theming and interface consistency.
+- Built UI elements for presenting dynamic information.
 
 ### Urdu Academy
 
-> An accessible, culturally rich web platform built in collaboration with designers and stakeholders — serving an educational and literary audience.
+An educational and cultural platform designed around accessible content presentation and Urdu typography.
 
-| | |
-|---|---|
-| **Tech Stack** | React · Tailwind CSS |
-| **Type** | Education / Cultural |
+**Tech:** React · Tailwind CSS
 
-**Key Highlights**
-
-- Delivered **full WCAG compliance** — accessibility-first approach throughout
-- Typography-focused design supporting Urdu script rendering
-- Cross-functional collaboration with designers, PMs, and content stakeholders
-- Responsive UI aligned with client brand requirements and UX goals
+- Developed responsive content-focused interfaces.
+- Considered typography and readability for Urdu content.
+- Collaborated around design and content requirements.
 
 ---
 
@@ -213,13 +158,10 @@ src/
 
 ---
 
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
+**Always learning. Always building.**
 
-**Always learning, always building, always growing**
-
-*"The best interface is one the user never has to think about."*
+*The best interfaces make complex things feel simple.*
 
 </div>
