@@ -1,167 +1,341 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Nitika%20Pral&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Frontend%20Developer%20%7C%20React%20Specialist&descAlignY=52&descSize=16" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,50:172554,100:312E81&height=220&section=header&text=NITIKA%20PRAL&fontSize=55&fontColor=E2E8F0&animation=fadeIn&fontAlignY=38&desc=FRONTEND%20DEVELOPER%20%7C%20REACT%20SPECIALIST&descSize=16&descAlignY=58" />
 
-### Turning ideas into thoughtful, responsive web experiences
+### Building digital experiences with code, creativity & precision.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=React+%7C+JavaScript+%7C+TypeScript;Responsive+and+accessible+interfaces;Building+scalable+frontend+experiences)](https://git.io/typing-svg)
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Frontend+Developer+%7C+React.js;Crafting+responsive+user+experiences;Building+scalable+web+applications;Turning+designs+into+functional+products" />
+</p>
 
-[![GitHub followers](https://img.shields.io/github/followers/Nitikapral?label=Follow&style=social)](https://github.com/Nitikapral)
-[![Profile Views](https://komarev.com/ghpvc/?username=Nitikapral&label=Profile%20Views&color=58A6FF&style=flat)](https://github.com/Nitikapral)
+<p>
+  <a href="https://github.com/Nitikapral">
+    <img src="https://img.shields.io/badge/GitHub-Nitika%20Pral-0F172A?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/nitika-pral-6a80a22a7/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:pralnitika@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=Nitikapral&label=PROFILE+VIEWS&color=38BDF8&style=flat-square" />
 
 </div>
 
 ---
 
-## About Me
+## `01 / DEVELOPER PROFILE`
 
-I'm **Nitika Pral**, a Frontend Developer with 3+ years of experience building responsive, maintainable, and user-focused web applications. I work primarily with **React.js, JavaScript, and modern frontend technologies**, turning product requirements and designs into reliable interfaces.
+<table>
+<tr>
+<td width="55%" valign="top">
 
-My experience includes government, energy, real estate, and education platforms. I enjoy creating reusable components, integrating APIs, improving usability, and paying attention to accessibility and performance.
+### About Me
+
+Hey! I'm **Nitika Pral**, a Frontend Developer with **3+ years of experience** building responsive, interactive and user-friendly web applications.
+
+I specialize in React.js and modern frontend development, with experience across government, energy, real estate and education platforms.
+
+- Building scalable React applications
+- Developing reusable UI components
+- Integrating REST APIs
+- Creating responsive interfaces
+- Improving usability and accessibility
+- Exploring modern animations and 3D interfaces
+
+</td>
+<td width="45%" valign="top">
+
+### Developer Snapshot
 
 ```javascript
-const nitika = {
+const developer = {
+  name: "Nitika Pral",
   role: "Frontend Developer",
-  experience: "3+ years",
-  location: "India",
-  focus: [
-    "React application development",
-    "Responsive UI engineering",
-    "Reusable component architecture",
-    "Accessibility and user experience"
+  experience: "3+ Years",
+  primaryStack: [
+    "React.js",
+    "JavaScript",
+    "TypeScript"
   ],
-  currentlyExploring: ["GSAP", "Three.js", "Frontend performance"]
+  interests: [
+    "UI Engineering",
+    "Web Animation",
+    "Performance"
+  ],
+  location: "India"
 };
 ```
 
+</td>
+</tr>
+</table>
+
 ---
 
-## Tech Stack
+## `02 / TECHNOLOGY STACK`
 
-### Frontend Development
+### Core Technologies
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,tailwind,bootstrap,sass" />
+</p>
 
 ### Animation & 3D
 
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)
+<p align="left">
+<img src="https://skillicons.dev/icons?i=threejs" />
+<img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black" />
+</p>
 
-### Tools & Workflow
+### Development Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,nodejs,php,mysql" />
+</p>
+
+### What I Work With
+
+| Area | Technologies |
+|:---|:---|
+| Frontend | React.js, JavaScript, TypeScript |
+| State Management | Redux Toolkit, Context API |
+| Styling | Tailwind CSS, SCSS, Bootstrap |
+| API Integration | REST APIs, Axios |
+| Animation | GSAP, Three.js |
+| Backend Basics | Node.js, PHP, MySQL |
+| Workflow | Git, GitHub, VS Code, Figma |
 
 ---
 
-## React Development
+## `03 / REACT ENGINEERING`
 
-- **Component architecture:** Building reusable, composable components with clear responsibilities.
-- **Hooks and state:** Working with `useState`, `useEffect`, `useReducer`, `useContext`, and custom hooks.
-- **API integration:** Connecting REST APIs and managing loading, success, and error states.
-- **Responsive styling:** Creating consistent interfaces with Tailwind CSS, SCSS, and Bootstrap.
-- **Performance:** Applying lazy loading, code splitting, and memoization where appropriate.
-- **Motion and interaction:** Exploring GSAP-powered animations and Three.js experiences.
-- **Accessibility:** Using semantic HTML, keyboard-friendly interactions, and accessible UI patterns.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Typical Project Structure
+### Architecture & Development
+
+- Reusable component architecture
+- Custom React Hooks
+- Component composition
+- State management
+- React Router
+- Clean code practices
+
+</td>
+<td width="50%" valign="top">
+
+### Performance & Experience
+
+- Lazy loading
+- Code splitting
+- API integration
+- Responsive design
+- Loading and error states
+- Accessible UI patterns
+
+</td>
+</tr>
+</table>
+
+### Development Philosophy
 
 ```text
-src/
-├── components/
-├── pages/
-├── hooks/
-├── context/
-├── services/
-├── utils/
-└── assets/
+01. Understand the requirement
+02. Plan the component architecture
+03. Build reusable UI components
+04. Integrate APIs and application state
+05. Optimize responsiveness and performance
+06. Test, refine and deliver
 ```
 
 ---
 
-## Featured Projects
+## `04 / FEATURED PROJECTS`
 
-### National Dam Safety Authority (NDSA)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A public-sector web platform focused on dam safety guidelines, compliance information, and public awareness.
+### 🏛️ National Dam Safety Authority
 
-**Tech:** React · Tailwind CSS · REST APIs
+**Government / Public Sector**
 
-- Developed responsive interfaces for information-heavy content.
-- Worked on accessible layouts and intuitive content navigation.
-- Integrated dynamic data and API-driven UI elements.
+A web platform focused on dam safety guidelines, compliance information and public awareness.
 
-### Mital Green Energy
+**Stack:** React · Tailwind CSS · REST APIs
 
-A corporate web experience for a green energy brand, with an emphasis on visual storytelling and user experience.
+- Responsive information architecture
+- Accessible content presentation
+- Dynamic API-driven interfaces
 
-**Tech:** React · SCSS · GSAP
+</td>
+<td width="50%" valign="top">
 
-- Built responsive sections and branded UI components.
-- Used motion to support the visual flow of the experience.
-- Focused on clear content hierarchy and calls to action.
+### 🌱 Mital Green Energy
 
-### Kreate SPC
+**Corporate / Clean Energy**
 
-A real-estate and smart-property web application with API-connected frontend experiences.
+A modern digital experience for a green energy company, focusing on brand storytelling and interactive interfaces.
 
-**Tech:** React · Tailwind CSS · REST APIs
+**Stack:** React · SCSS · GSAP
 
-- Integrated REST APIs into frontend workflows.
-- Built responsive, data-driven interface components.
-- Focused on consistent layouts across screen sizes.
+- Interactive UI components
+- Scroll-based animations
+- Responsive layouts
+- Brand-focused design
 
-### Kreate Energy
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-An energy-sector platform with reusable interface components and data-focused user experiences.
+### 🏢 Kreate SPC
 
-**Tech:** React · SCSS
+**Real Estate / PropTech**
 
-- Developed reusable frontend components.
-- Worked on theming and interface consistency.
-- Built UI elements for presenting dynamic information.
+A responsive real-estate platform with API-integrated frontend experiences.
 
-### Urdu Academy
+**Stack:** React · Tailwind CSS · REST APIs
 
-An educational and cultural platform designed around accessible content presentation and Urdu typography.
+- Dynamic data rendering
+- API integration
+- Responsive dashboards
 
-**Tech:** React · Tailwind CSS
+</td>
+<td width="50%" valign="top">
 
-- Developed responsive content-focused interfaces.
-- Considered typography and readability for Urdu content.
-- Collaborated around design and content requirements.
+### ⚡ Kreate Energy
+
+**Energy / Data-Driven**
+
+An energy-sector platform featuring reusable components and dynamic user experiences.
+
+**Stack:** React · SCSS
+
+- Reusable component development
+- Theming and UI consistency
+- Dynamic information presentation
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+### 📚 Urdu Academy
+
+**Education / Cultural Platform**
+
+An educational platform focused on accessible content presentation and Urdu typography.
+
+**Stack:** React · Tailwind CSS
+
+- Responsive content interfaces
+- Typography-focused layouts
+- Accessibility-conscious UI
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Let's Connect
+## `05 / GITHUB ANALYTICS`
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-pralnitika%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pralnitika@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nitika_Pral-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nitika-pral-6a80a22a7/)
-[![GitHub](https://img.shields.io/badge/GitHub-Nitikapral-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nitikapral)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-58A6FF?style=for-the-badge&logo=vercel&logoColor=white)](https://nitikapral.github.io/portfolio/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat_Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919541614951)
+<a href="https://github.com/Nitikapral">
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Nitikapral&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A78BFA&text_color=CBD5E1&rank_icon=github" />
+</a>
+
+<a href="https://github.com/Nitikapral">
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nitikapral&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1" />
+</a>
+
+<br/>
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Nitikapral&theme=tokyonight&hide_border=true&background=0D1117&stroke=1E293B&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8" />
+
+<br/>
+
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nitikapral&theme=tokyonight" />
 
 </div>
 
 ---
 
+## `06 / CURRENT FOCUS`
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+### ⚛️
+
+**React Engineering**
+
+Scalable and reusable frontend architecture.
+
+</td>
+<td width="33%" align="center">
+
+### 🎨
+
+**UI / UX**
+
+Clean, responsive and accessible interfaces.
+
+</td>
+<td width="33%" align="center">
+
+### ✨
+
+**Creative Development**
+
+Exploring GSAP and Three.js.
+
+</td>
+</tr>
+</table>
+
+---
+
+## `07 / LET'S CONNECT`
+
 <div align="center">
 
-**Always learning. Always building.**
+### Have an idea? Let's build something meaningful.
 
-*The best interfaces make complex things feel simple.*
+<a href="mailto:pralnitika@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-pralnitika%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+</a>
+
+<a href="https://www.linkedin.com/in/nitika-pral-6a80a22a7/">
+<img src="https://img.shields.io/badge/LINKEDIN-Nitika%20Pral-0F172A?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+</a>
+
+<a href="https://github.com/Nitikapral">
+<img src="https://img.shields.io/badge/GITHUB-Nitikapral-0F172A?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://nitikapral.github.io/portfolio/">
+<img src="https://img.shields.io/badge/PORTFOLIO-Explore-0F172A?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+<a href="https://wa.me/919541614951">
+<img src="https://img.shields.io/badge/WHATSAPP-Chat-0F172A?style=for-the-badge&logo=whatsapp&logoColor=25D366" />
+</a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,50:172554,100:312E81&height=120&section=footer" />
+
+**BUILD • CREATE • IMPROVE • REPEAT**
+
+<sub>Crafting better digital experiences, one component at a time.</sub>
 
 </div>
